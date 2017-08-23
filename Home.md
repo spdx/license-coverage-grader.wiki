@@ -3,10 +3,9 @@
 license-coverage-grader is a command line tool written in python. It take an SPDX document and pointer to the original source files, and determine a "grade" score to quantify how complete the licensing information is at the file level for the code represented by the SPDX document.
 
 **What does the license-coverage-grader tool do?**
-
- *Determines how compatible an SPDX document is to its original source files
- *Determines all source files in a source code package by counting blank lines, comment lines, and physical lines of   source code 
- *determine a "grade" score to quantify how complete the licensing information is at the file level for the code represented by the SPDX document.
+ * Determines how compatible an SPDX document is to its original source files
+ * Determines all source files in a source code package by counting blank lines, comment lines, and physical lines of   source code 
+ * Determine a "grade" score to quantify how complete the licensing information is at the file level for the code represented by the SPDX document.
 
 **How does it work?**
 
