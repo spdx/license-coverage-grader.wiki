@@ -18,3 +18,4 @@ Ideal OS: Ubuntu 16.04 LTS
 
 * Run `pip install --editable .` to install all the project dependencies on your virtual environment.
 
+Enjoy!
