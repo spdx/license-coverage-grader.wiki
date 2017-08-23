@@ -11,7 +11,7 @@ To set up license-coverage-grader for local development:
 
    Or use HTTPS:
 
-        git clone https://github.com/your_name_here/license-coverage-grader.git
+       git clone https://github.com/your_name_here/license-coverage-grader.git
 
 3. Create a branch for local development::
 
