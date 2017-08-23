@@ -12,6 +12,7 @@ git clone git@github.com:your_name_here/license-coverage-grader.git
    Or use HTTPS:
 
 git clone https://github.com/your_name_here/license-coverage-grader.git
+
 3. Create a branch for local development::
 
     git checkout -b name-of-your-bugfix-or-feature
