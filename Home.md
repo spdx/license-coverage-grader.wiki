@@ -10,13 +10,12 @@ license-coverage-grader is a command line tool written in python. It take an SPD
 **How does it work?**
 
 Given an SPDX document and its source code package license-coverage-grader will:-
-
- *Scan the SPDX document and parse the result into XML
- *Scan and analyse the source code package 
- *Use a specialized parser to count physical lines of source code in a source file
- *Count all the source files in a given source package
- *Count all the source files containing license information found in the source package
- *Compute a grade score for the source package  
+ * Scan the SPDX document and parse the result into XML
+ * Scan and analyse the source code package 
+ * Use a specialized parser to count physical lines of source code in a source file
+ * Count all the source files in a given source package
+ * Count all the source files containing license information found in the source package
+ * Compute a grade score for the source package  
 
 **What it doesn't do**
 
