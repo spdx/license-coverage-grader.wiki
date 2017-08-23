@@ -1,0 +1,1 @@
+© 2017 SPDX, Curtsy of Google Summer of Code
