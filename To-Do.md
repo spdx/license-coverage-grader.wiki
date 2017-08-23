@@ -8,4 +8,4 @@ Improved on the initial set of heuristics based on MIME types for what file type
 
 **3 Improve Output Display**
 
-Currently the result is displayed on the command line. In the future, the display result should be formatted in a likely tabulated format
+Currently the result is displayed on the command line. In the future, the display result should be formatted in a tabulated format
