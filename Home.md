@@ -19,4 +19,4 @@ Given an SPDX document and its source code package license-coverage-grader will:
 
 **What it doesn't do**
 
-The license-coverage-grader tool does not generate an SPDX document by its right. The tool only takes and already made SPDX document and and pointer to the original source files to determine a grade  score for the source package.
+The license-coverage-grader tool does not generate an SPDX document by its right. The tool only takes an already made SPDX document and pointer to the original source files to determine a grade  score for the source package.
