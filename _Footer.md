@@ -1,1 +1,1 @@
-© 2017, Curtsy of Google Summer of Code
+© 2017
